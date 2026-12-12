@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@silkor/core':
-        specifier: ^0.1.0
-        version: 0.1.0
+        specifier: ^1.0.0
+        version: 1.0.0
       '@silkor/preset':
-        specifier: ^0.1.0
-        version: 0.1.0
+        specifier: ^1.0.0
+        version: 1.0.0(@silkor/core@1.0.0)(@silkor/plugin-clipboard@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-command@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-exporter@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-history@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-interaction@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-selection@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-text-editor@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-viewport@1.0.0(@silkor/core@1.0.0))
     devDependencies:
       '@changesets/changelog-github':
         specifier: ^1.0.1
@@ -1153,45 +1153,71 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@silkor/core@0.1.0':
-    resolution: {integrity: sha512-1u3hkV5ItM7SoxHgv7ZlvoMS11poDiuAg3IvYm47ew9sbw2bMBqmRDauqJKl2W+0k1Js+yU651w4zt9ZANlQDQ==}
+  '@silkor/core@1.0.0':
+    resolution: {integrity: sha512-fGUXxhrxW7BFPWxsqqtdoFzg+BV+y9ubtAzVrYsszBFEgLskJSYr+yHT48mVZZ1s1mDyVyU0LFIrhEGHz9g0+Q==}
     engines: {node: '>=18'}
 
-  '@silkor/plugin-clipboard@0.1.0':
-    resolution: {integrity: sha512-LuiApsw9sm8iSd5dzN8tkTSFubvxQOJZRUv5cPY+dikZXOrlGIzR80+kM59mA4xOb3QH7m3e0Eje5tLtomJLlw==}
+  '@silkor/plugin-clipboard@1.0.0':
+    resolution: {integrity: sha512-QJw+ta9VNwhp/6HhgABiZAWGRq87C0gl7fVLeQFX6AUd0z/rPBmogLWaOMMWaEMnhkIg2RGejMgYnKOaxKZlbA==}
     engines: {node: '>=18'}
+    peerDependencies:
+      '@silkor/core': ^1.0.0
 
-  '@silkor/plugin-command@0.1.0':
-    resolution: {integrity: sha512-hl1/xFSdcxdDmoLfCzhCQcPKrIMfjH4f7CAJxrkuuid6ZpQihhXqfrH5nNZQCz1kzN18y+swpJkzKxCEcwGVHg==}
+  '@silkor/plugin-command@1.0.0':
+    resolution: {integrity: sha512-61CvdN9Atd6ZAqnEt2LfslED8WjLHtRhAYKR0Vwg2TbzfjeynfWfrrRWPKtRt+86DgCV10x2zepp4sYd1B5/dg==}
     engines: {node: '>=18'}
+    peerDependencies:
+      '@silkor/core': ^1.0.0
 
-  '@silkor/plugin-exporter@0.1.0':
-    resolution: {integrity: sha512-ydifQiuGJkVEGBEHzit1K+JF2iHL0gktZPuXetth6RRv/qaeiDKm4F4IWgx7TQTdRibkuB8FjQCVX3GMlA4pLw==}
+  '@silkor/plugin-exporter@1.0.0':
+    resolution: {integrity: sha512-PHA1iATTugV2IgzvRFKBM2CqEkNqKIlTMmi8/o7AXZWJNM2gckXR/Tj8kECKJXNbZX3I4DcxTgs9wOkkHuOI1w==}
     engines: {node: '>=18'}
+    peerDependencies:
+      '@silkor/core': ^1.0.0
 
-  '@silkor/plugin-history@0.1.0':
-    resolution: {integrity: sha512-7lKpzCYSw2B5gcpICTq2SmQ+DSBXScmiyKCopYADlKevNisuQaRKmfQLu/TMkw/8GJDiJEmyZiYUUi1P56NFaA==}
+  '@silkor/plugin-history@1.0.0':
+    resolution: {integrity: sha512-0Hf+k2UebyF8uk6tL6fZLoWgg9UJyH6Nmh0qTqlrjMCSuh7J/Rj+JKcqI2gG5SMA0b8NnJPv06CbTiCSUvQ43Q==}
     engines: {node: '>=18'}
+    peerDependencies:
+      '@silkor/core': ^1.0.0
 
-  '@silkor/plugin-interaction@0.1.0':
-    resolution: {integrity: sha512-uL+0Q6UOQiEctUHnWC6FWCMKjynRkbeXTTeerwpbrGcrR7XWm9RuyovYOdQgodGZW/t3B/TK1h7dozSUTn1nQQ==}
+  '@silkor/plugin-interaction@1.0.0':
+    resolution: {integrity: sha512-/aF59p6QPAwrD/G2WMxGQKyGWOwqHiyfVQFPC1liDcah5e0RKUMc4AtRMWJwxqITtiZ8FHLzmPKsByr8WVLzoA==}
     engines: {node: '>=18'}
+    peerDependencies:
+      '@silkor/core': ^1.0.0
 
-  '@silkor/plugin-selection@0.1.0':
-    resolution: {integrity: sha512-Dx+v1IBRG7x1rXpLeBxto53RL6eGh+OgQsZHUOimG1+CFBrRxWL0nZ4HLVVxB4hsE3MjkLMdZl299bRSmJ1StQ==}
+  '@silkor/plugin-selection@1.0.0':
+    resolution: {integrity: sha512-M0KGb1Vh/pjISALOFas8iyu9jnsNbhqNNGEWtT6Acm973+Id1N2jfIpT//Q/Do28mtEhtT+UjcEqWHXh1qXhmg==}
     engines: {node: '>=18'}
+    peerDependencies:
+      '@silkor/core': ^1.0.0
 
-  '@silkor/plugin-text-editor@0.1.0':
-    resolution: {integrity: sha512-DQT84BnQfOEAxj2nltTN1S6l2jeY5+q7q2PNkGeTogpzvZBO5o5HwpO7b9CtHZ1bEWkFRiNPAQhW0rdQsWk4MQ==}
+  '@silkor/plugin-text-editor@1.0.0':
+    resolution: {integrity: sha512-GIvtbMEf43+oS5jmFmCtj4Pqcziox9iMf6Dj5RArXw0zu8rZji00G9Vd/tJd+Yg3S4HgCJWKTYqJ03lL2sPa6A==}
     engines: {node: '>=18'}
+    peerDependencies:
+      '@silkor/core': ^1.0.0
 
-  '@silkor/plugin-viewport@0.1.0':
-    resolution: {integrity: sha512-x/dqoGFNaZjpoKTayFh3T5Z1DpL6FqWi287xqoG2IMedcXYJBFZlO+pC+k3DD1cguO8n3j/FPg0Z+vB8KzL8AA==}
+  '@silkor/plugin-viewport@1.0.0':
+    resolution: {integrity: sha512-9Nib6kS2RU/gDWdSzVlz824G/Rv4IufLsN0kcFCLlRobkWRaR3f/TSKInoopK3ZFsIN0SVQ7VU00RBZb0KgX2A==}
     engines: {node: '>=18'}
+    peerDependencies:
+      '@silkor/core': ^1.0.0
 
-  '@silkor/preset@0.1.0':
-    resolution: {integrity: sha512-+M6SJflxuIHNc9rndjPFcOrFFGd0G0Guv+Z105E9BNKKCkcJ0Ql652CgHxz9YRf78/Q6wPH1ZPYfHt1vzIUS9A==}
+  '@silkor/preset@1.0.0':
+    resolution: {integrity: sha512-jR39kZUhUXu2F/70yafc6OaD2xc1DgC2XybemER0TR5MVGRBczgoA1vF6zrWRqPzc9QYN549LutHhS8vX7g3Jw==}
     engines: {node: '>=18'}
+    peerDependencies:
+      '@silkor/core': ^1.0.0
+      '@silkor/plugin-clipboard': ^1.0.0
+      '@silkor/plugin-command': ^1.0.0
+      '@silkor/plugin-exporter': ^1.0.0
+      '@silkor/plugin-history': ^1.0.0
+      '@silkor/plugin-interaction': ^1.0.0
+      '@silkor/plugin-selection': ^1.0.0
+      '@silkor/plugin-text-editor': ^1.0.0
+      '@silkor/plugin-viewport': ^1.0.0
 
   '@sindresorhus/merge-streams@4.0.0':
     resolution: {integrity: sha512-tlqY9xq5ukxTUZBmoOp+m61cqwQD5pHJtFY3Mn8CA8ps6yghLH/Hw8UPdqg4OLmFW3IFlcXnQNmo/dh8HzXYIQ==}
@@ -3868,51 +3894,51 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@silkor/core@0.1.0': {}
+  '@silkor/core@1.0.0': {}
 
-  '@silkor/plugin-clipboard@0.1.0':
+  '@silkor/plugin-clipboard@1.0.0(@silkor/core@1.0.0)':
     dependencies:
-      '@silkor/core': 0.1.0
+      '@silkor/core': 1.0.0
 
-  '@silkor/plugin-command@0.1.0':
+  '@silkor/plugin-command@1.0.0(@silkor/core@1.0.0)':
     dependencies:
-      '@silkor/core': 0.1.0
+      '@silkor/core': 1.0.0
 
-  '@silkor/plugin-exporter@0.1.0':
+  '@silkor/plugin-exporter@1.0.0(@silkor/core@1.0.0)':
     dependencies:
-      '@silkor/core': 0.1.0
+      '@silkor/core': 1.0.0
 
-  '@silkor/plugin-history@0.1.0':
+  '@silkor/plugin-history@1.0.0(@silkor/core@1.0.0)':
     dependencies:
-      '@silkor/core': 0.1.0
+      '@silkor/core': 1.0.0
 
-  '@silkor/plugin-interaction@0.1.0':
+  '@silkor/plugin-interaction@1.0.0(@silkor/core@1.0.0)':
     dependencies:
-      '@silkor/core': 0.1.0
+      '@silkor/core': 1.0.0
 
-  '@silkor/plugin-selection@0.1.0':
+  '@silkor/plugin-selection@1.0.0(@silkor/core@1.0.0)':
     dependencies:
-      '@silkor/core': 0.1.0
+      '@silkor/core': 1.0.0
 
-  '@silkor/plugin-text-editor@0.1.0':
+  '@silkor/plugin-text-editor@1.0.0(@silkor/core@1.0.0)':
     dependencies:
-      '@silkor/core': 0.1.0
+      '@silkor/core': 1.0.0
 
-  '@silkor/plugin-viewport@0.1.0':
+  '@silkor/plugin-viewport@1.0.0(@silkor/core@1.0.0)':
     dependencies:
-      '@silkor/core': 0.1.0
+      '@silkor/core': 1.0.0
 
-  '@silkor/preset@0.1.0':
+  '@silkor/preset@1.0.0(@silkor/core@1.0.0)(@silkor/plugin-clipboard@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-command@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-exporter@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-history@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-interaction@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-selection@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-text-editor@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-viewport@1.0.0(@silkor/core@1.0.0))':
     dependencies:
-      '@silkor/core': 0.1.0
-      '@silkor/plugin-clipboard': 0.1.0
-      '@silkor/plugin-command': 0.1.0
-      '@silkor/plugin-exporter': 0.1.0
-      '@silkor/plugin-history': 0.1.0
-      '@silkor/plugin-interaction': 0.1.0
-      '@silkor/plugin-selection': 0.1.0
-      '@silkor/plugin-text-editor': 0.1.0
-      '@silkor/plugin-viewport': 0.1.0
+      '@silkor/core': 1.0.0
+      '@silkor/plugin-clipboard': 1.0.0(@silkor/core@1.0.0)
+      '@silkor/plugin-command': 1.0.0(@silkor/core@1.0.0)
+      '@silkor/plugin-exporter': 1.0.0(@silkor/core@1.0.0)
+      '@silkor/plugin-history': 1.0.0(@silkor/core@1.0.0)
+      '@silkor/plugin-interaction': 1.0.0(@silkor/core@1.0.0)
+      '@silkor/plugin-selection': 1.0.0(@silkor/core@1.0.0)
+      '@silkor/plugin-text-editor': 1.0.0(@silkor/core@1.0.0)
+      '@silkor/plugin-viewport': 1.0.0(@silkor/core@1.0.0)
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
